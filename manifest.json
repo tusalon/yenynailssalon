@@ -1,0 +1,22 @@
+{
+  "name": "Yenynails salon",
+  "short_name": "Yenynails",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/yenynailssalon/",
+  "scope": "/yenynailssalon/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/yenynailssalon/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/yenynailssalon/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
