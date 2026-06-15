@@ -1,6 +1,6 @@
 // sw.js - Service Worker para Yenynails salon
 
-const CACHE_NAME = 'yenynailssalon-v49';
+const CACHE_NAME = 'yenynailssalon-v56';
 const urlsToCache = [
   '/yenynailssalon/',
   '/yenynailssalon/index.html',
